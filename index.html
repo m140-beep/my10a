@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<title>10-А клас | Елінт</title>
+<style>
+body {
+margin: 0;
+font-family: 'Arial', sans-serif;
+background: linear-gradient(to right, #f5f7fa, #c3cfe2);
+color: #333;
+}
+
+header {
+background: #4a4e69;
+color: white;
+text-align: center;
+padding: 30px 20px;
+}
+
+header h1 {
+margin: 0;
+font-size: 36px;
+}
+
+header p {
+margin-top: 10px;
+font-size: 18px;
+}
+
+nav {
+background: #22223b;
+display: flex;
+justify-content: center;
+gap: 20px;
+padding: 10px;
+}
+
+nav a {
+color: white;
+text-decoration: none;
+font-weight: bold;
+cursor: pointer;
+}
+
+nav a:hover {
+text-decoration: underline;
+}
+
+section {
+padding: 40px;
+max-width: 900px;
+margin: auto;
+display: none;
+}
+
+section.active {
+display: block;
+}
+
+.card {
+background: white;
+padding: 20px;
+margin-top: 20px;
+border-radius: 12px;
+box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+footer {
+text-align: center;
+padding: 20px;
+background: #4a4e69;
+color: white;
+margin-top: 30px;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>10-А клас</h1>
+<p>Запорізький колегіум "Елінт"</p>
+<p>Філологічний напрям ✨</p>
+</header>
+
+<nav>
+<a onclick="showSection('home')">Головна</a>
+<a onclick="showSection('about')">Про нас</a>
+<a onclick="showSection('subjects')">Навчання</a>
+<a onclick="showSection('fun')">Життя класу</a>
+</nav>
+
+<section id="home" class="active">
+<div class="card">
+<h2>Вітаємо на сайті нашого класу 💙</h2>
+<p>Ми — учні 10-А класу Запорізького колегіуму "Елінт".</p>
+<p>Наш клас дружній, творчий та дуже амбітний 😎</p>
+</div>
+</section>
+
+<section id="about">
+<div class="card">
+<h2>Про наш клас</h2>
+<p>Ми навчаємось на філологічному напрямі, тому особливу увагу приділяємо українській мові та літературі.</p>
+<p>Любимо обговорювати книги, писати тексти та розвивати мовлення.</p>
+</div>
+</section>
+
+<section id="subjects">
+<div class="card">
+<h2>Наше навчання 📚</h2>
+<ul>
+<li>Поглиблена українська мова</li>
+<li>Українська література</li>
+<li>Англійська мова</li>
+<li>Інші шкільні предмети</li>
+</ul>
+</div>
+</section>
+
+<section id="fun">
+<div class="card">
+<h2>Життя класу 🎉</h2>
+<p>Ми беремо участь у заходах, святкуємо події та просто круто проводимо час разом.</p>
+<button onclick="showMessage()">Натисни сюди 😄</button>
+</div>
+</section>
+
+<footer>
+<p>© 2026 10-А клас | Елінт</p>
+</footer>
+
+<script>
+function showSection(id) {
+const sections = document.querySelectorAll("section");
+sections.forEach(sec => sec.classList.remove("active"));
+document.getElementById(id).classList.add("active");
+}
+
+function showMessage() {
+alert("Наш клас — найкращий 💙");
+}
+</script>
+
+</body>
+</html>
